@@ -1366,3 +1366,164 @@ section {
 #backToTop:hover {
     background-color: #39784B;
 }
+
+/* AVAILABILITY CALENDAR */
+
+.availability-section {
+    padding: 80px 20px;
+    background: var(--cream);
+}
+
+.availability-container {
+    max-width: 850px;
+    margin: auto;
+    text-align: center;
+}
+
+.availability-container h2 {
+    color: var(--forest);
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+.availability-container p {
+    color: var(--dark);
+    margin-bottom: 35px;
+}
+
+.calendar {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+.calendar-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.calendar-header h3 {
+    color: var(--forest);
+    font-size: 1.3rem;
+}
+
+.calendar-header button {
+    background: var(--forest);
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.calendar-weekdays,
+.calendar-days {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 8px;
+}
+
+.calendar-weekdays div {
+    font-weight: bold;
+    color: var(--forest);
+    padding: 10px 0;
+}
+
+.calendar-days div {
+    padding: 14px 5px;
+    border-radius: 8px;
+    background: #f1f3ed;
+    color: var(--dark);
+}
+
+.calendar-legend {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 25px;
+    font-size: 0.95rem;
+}
+
+@media (max-width: 600px) {
+
+    .calendar {
+        padding: 12px;
+    }
+
+    .calendar-weekdays,
+    .calendar-days {
+        gap: 4px;
+    }
+
+    .calendar-days div {
+        padding: 12px 2px;
+        font-size: 0.85rem;
+    }
+
+    .calendar-legend {
+        gap: 12px;
+        font-size: 0.85rem;
+    }
+}
+
+/* CALENDAR DATE STATUS */
+
+.calendar-days .available {
+    background: #dcefdc;
+    color: #285B3B;
+}
+
+.calendar-days .reserved {
+    background: #F5C542;
+    color: #503900;
+    font-weight: bold;
+    border: 2px solid #C59618;
+}
+
+.calendar-days .unavailable {
+    background: #eeeeee;
+    color: #999999;
+}
+
+/* CALENDAR INTERACTION */
+
+.calendar-days .available {
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.calendar-days .available:hover {
+    background: var(--forest);
+    color: white;
+    transform: scale(1.05);
+}
+
+.calendar-days .reserved,
+.calendar-days .unavailable {
+    cursor: not-allowed;
+    opacity: 0.8;
+}
+
+/* ENQUIRY RECEIVED DATES */
+
+.calendar-days .enquiry {
+    background: #2878C8;
+    color: #FFFFFF;
+    font-weight: bold;
+    border: 2px solid #15518D;
+    cursor: not-allowed;
+}
+
+/* CALENDAR MESSAGE */
+
+.calendar-message {
+    margin-top: 18px;
+    min-height: 24px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--forest);
+}
