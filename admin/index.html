@@ -24,8 +24,24 @@
         <section class="booking-form">
             <h3>Add Booking</h3>
 
-            <!-- Booking form will be added here -->
+            <form id="bookingForm">
 
+                <label for="startDate">Start Date</label>
+                <input type="date" id="startDate" required>
+
+                <label for="endDate">End Date</label>
+                <input type="date" id="endDate" required>
+
+                <label for="bookingStatus">Booking Status</label>
+                <select id="bookingStatus" required>
+                    <option value="reserved">Reserved</option>
+                    <option value="enquiry">Enquiry</option>
+                    <option value="unavailable">Unavailable</option>
+                </select>
+
+                <button type="submit">Add Booking</button>
+
+            </form>
         </section>
 
         <section class="booking-list">

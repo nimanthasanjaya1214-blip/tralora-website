@@ -75,3 +75,39 @@ body {
     border-top: 1px solid #ddd;
     margin-top: 15px;
 }
+
+/* ADD BOOKING FORM */
+
+#bookingForm {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+#bookingForm label {
+    font-weight: bold;
+    color: #285B3B;
+}
+
+#bookingForm input,
+#bookingForm select {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    width: 100%;
+}
+
+#bookingForm button {
+    background: #285B3B;
+    color: white;
+    padding: 13px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#bookingForm button:hover {
+    background: #39784B;
+}

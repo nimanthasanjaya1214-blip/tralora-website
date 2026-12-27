@@ -54,7 +54,54 @@ document.addEventListener("DOMContentLoaded", function () {
         }
 
     }
+    // ADD BOOKING FORM
 
+    const bookingForm = document.getElementById("bookingForm");
+
+    bookingForm.addEventListener("submit", async function (event) {
+
+        event.preventDefault();
+
+        const startDate = document.getElementById("startDate").value;
+        const endDate = document.getElementById("endDate").value;
+        const status = document.getElementById("bookingStatus").value;
+
+        try {
+
+            const response = await fetch("/api/admin/bookings", {
+                method: "POST",
+                headers: {
+                    "Content-Type": "application/json"
+                },
+                body: JSON.stringify({
+                    start_date: startDate,
+                    end_date: endDate,
+                    status: status
+                })
+            });
+
+            const data = await response.json();
+
+            if (!response.ok) {
+                alert(data.message || "Unable to add booking.");
+                return;
+            }
+
+            alert("Booking added successfully!");
+
+            bookingForm.reset();
+
+            loadBookings();
+
+        } catch (error) {
+
+            alert("Something went wrong. Please try again.");
+
+            console.error(error);
+
+        }
+
+    });
     loadBookings();
 
 });
