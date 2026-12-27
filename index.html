@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -305,6 +306,58 @@
 
         </section>
 
+        <!-- AVAILABILITY CALENDAR -->
+
+        <section class="availability-section" id="availability">
+
+            <div class="availability-container">
+
+                <h2>Check Our Availability</h2>
+
+                <p>
+                    Choose your preferred travel dates.
+                    Let's plan your personalised Sri Lankan journey.
+                </p>
+
+                <div class="calendar">
+
+                    <div class="calendar-header">
+
+                        <button id="prevMonth">&lt;</button>
+
+                        <h3 id="monthYear"></h3>
+
+                        <button id="nextMonth">&gt;</button>
+
+                    </div>
+
+                    <div class="calendar-weekdays">
+                        <div>Sun</div>
+                        <div>Mon</div>
+                        <div>Tue</div>
+                        <div>Wed</div>
+                        <div>Thu</div>
+                        <div>Fri</div>
+                        <div>Sat</div>
+                    </div>
+
+                    <div class="calendar-days" id="calendarDays"></div>
+                    <p id="calendarMessage" class="calendar-message"></p>
+                </div>
+
+                <div class="calendar-legend">
+
+                    <span>🟢 Available</span>
+                    <span>🔵 Enquiry Received</span>
+                    <span>🟡 Reserved</span>
+                    <span>⚪ Unavailable</span>
+
+                </div>
+
+            </div>
+
+        </section>
+
         <!-- FREQUENTLY ASKED QUESTIONS -->
         <section class="faq-section" id="faq">
 
@@ -595,15 +648,21 @@
                         <select id="country" name="country" required>
                             <option value="">Select your country</option>
                             <option value="South Korea">South Korea</option>
-                            <option value="Japan">Japan</option>
-                            <option value="China">China</option>
-                            <option value="India">India</option>
                             <option value="United Kingdom">United Kingdom</option>
                             <option value="United States">United States</option>
                             <option value="Australia">Australia</option>
                             <option value="Germany">Germany</option>
                             <option value="France">France</option>
                             <option value="Canada">Canada</option>
+                            <option value="Netherlands">Netherlands</option>
+                            <option value="Denmark">Denmark</option>
+                            <option value="Switzerland">Switzerland</option>
+                            <option value="Japan">Japan</option>
+                            <option value="China">China</option>
+                            <option value="New Zealand">New Zealand</option>
+                            <option value="Spain">Spain</option>
+                            <option value="Russia">Russia</option>
+                            <option value="India">India</option>
                             <option value="Other">Other</option>
                         </select>
                         <label for="phone">Phone / WhatsApp Number</label>
