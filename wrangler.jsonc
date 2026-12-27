@@ -1,0 +1,20 @@
+{
+    "$schema": "node_modules/wrangler/config-schema.json",
+    "name": "tralora-website",
+    "main": "src/index.js",
+    "compatibility_date": "2026-12-27",
+    "assets": {
+        "directory": "./",
+        "binding": "ASSETS",
+        "run_worker_first": [
+            "/api/*"
+        ]
+    },
+    "d1_databases": [
+        {
+            "binding": "DB",
+            "database_name": "tralora-bookings",
+            "database_id": "13ba462a-6d82-4877-a0b5-379256e8d137"
+        }
+    ]
+}
