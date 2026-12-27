@@ -1,0 +1,77 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #F5F7EF;
+    color: #243329;
+}
+
+.admin-header {
+    background: #285B3B;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+.admin-header h1 {
+    font-size: 28px;
+    letter-spacing: 2px;
+}
+
+.admin-header p {
+    margin-top: 8px;
+}
+
+.admin-container {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.admin-container h2 {
+    margin-bottom: 25px;
+}
+
+.booking-form,
+.booking-list {
+    background: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+.booking-form h3,
+.booking-list h3 {
+    color: #285B3B;
+    margin-bottom: 20px;
+}
+
+/* BOOKING ITEMS */
+
+.booking-item {
+    background: #F5F7EF;
+    padding: 18px;
+    margin-bottom: 15px;
+    border-left: 4px solid #285B3B;
+    border-radius: 6px;
+}
+
+.booking-item p {
+    margin: 8px 0;
+    font-size: 15px;
+}
+
+.booking-item strong {
+    color: #285B3B;
+}
+
+.booking-item hr {
+    border: none;
+    border-top: 1px solid #ddd;
+    margin-top: 15px;
+}
