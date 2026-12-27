@@ -2,9 +2,35 @@ export default {
     async fetch(request, env) {
 
         const url = new URL(request.url);
+        // Get booking dates from database
+if (url.pathname === "/api/bookings" && request.method === "GET") {
 
+    try {
+
+        const result = await env.DB
+            .prepare("SELECT start_date, end_date, status FROM bookings")
+            .all();
+
+        return Response.json({
+            success: true,
+            bookings: result.results
+        });
+
+    } catch (error) {
+
+        return Response.json({
+            success: false,
+            error: error.message
+        }, { status: 500 });
+
+    }
+}
+
+        // Test database connection
         if (url.pathname === "/api/test") {
+
             try {
+
                 const result = await env.DB
                     .prepare("SELECT name FROM sqlite_master WHERE type = 'table'")
                     .all();
@@ -16,13 +42,16 @@ export default {
                 });
 
             } catch (error) {
+
                 return Response.json({
                     success: false,
                     error: error.message
                 }, { status: 500 });
+
             }
         }
 
+        // Serve the existing website
         return env.ASSETS.fetch(request);
     }
 };
