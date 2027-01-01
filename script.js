@@ -180,6 +180,7 @@ if (backToTop) {
     });
 
 }
+
 /* TRALORA AVAILABILITY CALENDAR */
 
 const calendarDays = document.getElementById("calendarDays");
@@ -190,10 +191,10 @@ const nextMonth = document.getElementById("nextMonth");
 
 if (calendarDays && monthYear && prevMonth && nextMonth) {
 
-
     let currentDate = new Date(2027, 4, 17);
-
     let bookingRanges = [];
+
+    // GET CALENDAR LANGUAGE
 
     function getCalendarLanguage() {
 
@@ -208,6 +209,7 @@ if (calendarDays && monthYear && prevMonth && nextMonth) {
         return locales[language] || "en-US";
     }
 
+    // GET TRANSLATED TEXT
 
     function getCalendarText(key) {
 
@@ -216,12 +218,15 @@ if (calendarDays && monthYear && prevMonth && nextMonth) {
         return traloraTranslations[language]?.[key]
             || traloraTranslations.en[key]
             || "";
-
     }
+
+    // LOAD BOOKINGS FROM DATABASE
 
     async function loadBookings() {
 
-        calendarMessage.textContent = getCalendarText("calendar.loading");
+        calendarMessage.textContent =
+            getCalendarText("calendar.loading");
+
         try {
 
             const response = await fetch("/api/bookings");
@@ -248,9 +253,10 @@ if (calendarDays && monthYear && prevMonth && nextMonth) {
                 getCalendarText("calendar.loadError");
 
             console.error("Calendar error:", error);
-
         }
     }
+
+    // RENDER CALENDAR
 
     function renderCalendar() {
 
@@ -259,7 +265,10 @@ if (calendarDays && monthYear && prevMonth && nextMonth) {
 
         monthYear.textContent = currentDate.toLocaleDateString(
             getCalendarLanguage(),
-            { month: "long", year: "numeric" }
+            {
+                month: "long",
+                year: "numeric"
+            }
         );
 
         const firstDay = new Date(year, month, 1).getDay();
@@ -267,31 +276,45 @@ if (calendarDays && monthYear && prevMonth && nextMonth) {
 
         calendarDays.innerHTML = "";
 
+        // EMPTY DAYS BEFORE FIRST DAY
+
         for (let i = 0; i < firstDay; i++) {
+
             const emptyDay = document.createElement("div");
+
             calendarDays.appendChild(emptyDay);
         }
+
+        // GET TODAY'S DATE
+
+        const now = new Date();
+
+        const todayKey =
+            `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, "0")}-${String(now.getDate()).padStart(2, "0")}`;
+
+        const launchDateKey = "2027-05-17";
+
+        // CREATE CALENDAR DAYS
 
         for (let day = 1; day <= lastDate; day++) {
 
             const dayElement = document.createElement("div");
+
             dayElement.textContent = day;
 
             const dateKey =
                 `${year}-${String(month + 1).padStart(2, "0")}-${String(day).padStart(2, "0")}`;
 
-            const selectedDate = new Date(year, month, day);
-            const launchDate = new Date(2027, 4, 17);
-            const today = new Date();
-
-            today.setHours(0, 0, 0, 0);
+            // FIND BOOKING FOR THIS DATE
 
             const booking = bookingRanges.find(range =>
                 dateKey >= range.start_date &&
                 dateKey <= range.end_date
             );
 
-            if (selectedDate < launchDate || selectedDate < today) {
+            // CHECK DATE STATUS
+
+            if (dateKey < launchDateKey || dateKey < todayKey) {
 
                 dayElement.classList.add("unavailable");
 
@@ -313,23 +336,9 @@ if (calendarDays && monthYear && prevMonth && nextMonth) {
 
                 dayElement.style.cursor = "pointer";
 
-                dayElement.addEventListener("click", function () {
-
-                    const travelDate = document.getElementById("travelDate");
-
-                    if (travelDate) {
-
-                        travelDate.value = dateKey;
-
-                        document.getElementById("contactForm").scrollIntoView({
-                            behavior: "smooth"
-                        });
-
-                    }
-
-                });
-
             }
+
+            // HANDLE DATE CLICK
 
             dayElement.addEventListener("click", function () {
 
@@ -337,10 +346,12 @@ if (calendarDays && monthYear && prevMonth && nextMonth) {
 
                     calendarMessage.textContent =
                         getCalendarText("calendar.reservedMessage");
+
                 } else if (dayElement.classList.contains("enquiry")) {
 
                     calendarMessage.textContent =
                         getCalendarText("calendar.enquiryMessage");
+
                 } else if (dayElement.classList.contains("unavailable")) {
 
                     calendarMessage.textContent =
@@ -350,6 +361,24 @@ if (calendarDays && monthYear && prevMonth && nextMonth) {
 
                     calendarMessage.textContent = "";
 
+                    const travelDate =
+                        document.getElementById("travelDate");
+
+                    const contactForm =
+                        document.getElementById("contactForm");
+
+                    if (travelDate) {
+
+                        travelDate.value = dateKey;
+
+                        if (contactForm) {
+
+                            contactForm.scrollIntoView({
+                                behavior: "smooth"
+                            });
+
+                        }
+                    }
                 }
 
             });
@@ -357,27 +386,46 @@ if (calendarDays && monthYear && prevMonth && nextMonth) {
             calendarDays.appendChild(dayElement);
 
         }
-
     }
+
+    // REFRESH CALENDAR WHEN LANGUAGE CHANGES
+
     document.addEventListener("traloraLanguageChanged", function () {
+
         renderCalendar();
+
     });
+
+    // PREVIOUS MONTH
+
     prevMonth.addEventListener("click", function () {
 
         currentDate.setMonth(currentDate.getMonth() - 1);
+
         renderCalendar();
 
     });
+
+    // NEXT MONTH
 
     nextMonth.addEventListener("click", function () {
 
         currentDate.setMonth(currentDate.getMonth() + 1);
+
         renderCalendar();
 
     });
 
-    loadBookings();
+    // WAIT UNTIL TRANSLATIONS ARE INITIALIZED
+
+    document.addEventListener(
+        "traloraTranslationsReady",
+        loadBookings,
+        { once: true }
+    );
+
 }
+
 // TRALORA LANGUAGE SWITCHER
 
 const traloraTranslations = {
@@ -1038,9 +1086,9 @@ const traloraTranslations = {
 
 };
 
+document.dispatchEvent(new Event("traloraTranslationsReady"));
 
 function changeTraloraLanguage(language) {
-
     const translations = traloraTranslations[language];
 
     if (!translations) return;
