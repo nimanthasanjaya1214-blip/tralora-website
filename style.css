@@ -1527,3 +1527,77 @@ section {
     font-weight: 600;
     color: var(--forest);
 }
+
+/* LANGUAGE SELECTOR */
+
+#languageSelector {
+    padding: 8px 10px;
+    border: 1px solid var(--sage);
+    border-radius: 6px;
+    background-color: var(--cream);
+    color: var(--forest);
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    outline: none;
+}
+
+#languageSelector:hover {
+    border-color: var(--forest);
+}
+
+#languageSelector:focus {
+    border-color: var(--leaf);
+}
+
+/* DESKTOP NAVIGATION - PREVENT TEXT WRAPPING */
+
+@media (min-width: 769px) {
+
+    .navbar {
+        gap: 12px;
+        padding-left: 24px;
+        padding-right: 24px;
+    }
+
+    .logo {
+        flex-shrink: 0;
+    }
+
+    .nav-links {
+        flex: 1;
+        justify-content: center;
+        gap: 4px;
+    }
+
+    .nav-links li {
+        flex-shrink: 0;
+    }
+
+    .nav-links a {
+        white-space: nowrap;
+        padding: 6px 7px;
+        font-size: 13px;
+    }
+
+    #languageSelector {
+        flex-shrink: 0;
+    }
+}
+
+/* COMPACT MOBILE HAMBURGER MENU */
+
+@media (max-width: 768px) {
+
+    .nav-links {
+        gap: 8px;
+        padding-top: 15px;
+        padding-bottom: 15px;
+    }
+
+    .nav-links a {
+        padding: 7px 15px;
+        line-height: 1.3;
+    }
+
+}

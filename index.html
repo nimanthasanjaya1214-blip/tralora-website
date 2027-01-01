@@ -3,13 +3,14 @@
 
 
 <head>
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>TRALORA | Discover the Unseen Sri Lanka</title>
+    <title>Private Sri Lanka Tours & Authentic Experiences | TRALORA</title>
 
     <meta name="description"
-        content="Discover authentic Sri Lankan experiences with TRALORA. Explore village life, wildlife, tea country, beautiful beaches and personalised private tours.">
+        content="Discover authentic Sri Lanka with TRALORA. Enjoy personalised private tours, village experiences, wildlife, beautiful beaches and hidden destinations with a local host.">
 
     <meta name="robots" content="index, follow">
 
@@ -33,6 +34,7 @@
 
 <body>
 
+
     <header>
         <nav class="navbar">
 
@@ -43,40 +45,48 @@
             </button>
 
             <ul class="nav-links" id="navLinks">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#experiences">Experiences</a></li>
-                <li><a href="#philosophy">Our Philosophy</a></li>
-                <li><a href="#booking">How to Book</a></li>
-                <li><a href="#faq">FAQs</a></li>
-                <li><a href="#destinations">Destinations</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#contact">Contact</a></li>
+                <li><a href="#home" data-i18n="nav.home">Home</a></li>
+                <li><a href="#experiences" data-i18n="nav.experiences">Experiences</a></li>
+                <li><a href="#philosophy" data-i18n="nav.philosophy">Our Philosophy</a></li>
+                <li><a href="#booking" data-i18n="nav.booking">How to Book</a></li>
+                <li><a href="#faq" data-i18n="nav.faq">FAQs</a></li>
+                <li><a href="#destinations" data-i18n="nav.destinations">Destinations</a></li>
+                <li><a href="#about" data-i18n="nav.about">About</a></li>
+                <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
             </ul>
+
+            <!-- LANGUAGE SELECTOR -->
+            <select id="languageSelector" aria-label="Choose language">
+                <option value="en">🇬🇧 English</option>
+                <option value="ko">🇰🇷 한국어</option>
+                <option value="de">🇩🇪 Deutsch</option>
+            </select>
 
         </nav>
     </header>
+
     <main>
 
         <section class="hero" id="home">
 
             <div class="hero-content">
 
-                <p class="subtitle">
+                <p class="subtitle" data-i18n="hero.subtitle">
                     AUTHENTIC EXPERIENCES · SRI LANKA
                 </p>
 
-                <h2>
+                <h2 data-i18n="hero.title">
                     Discover the<br>
                     Unseen Sri Lanka
                 </h2>
 
-                <p class="hero-description">
+                <p class="hero-description" data-i18n="hero.description">
                     Explore hidden places, experience local
                     culture and discover the natural beauty
                     of our island.
                 </p>
 
-                <a href="#experiences" class="hero-button">
+                <a href="#experiences" class="hero-button" data-i18n="hero.button">
                     Explore Experiences
                 </a>
 
@@ -88,19 +98,18 @@
 
             <div class="section-heading">
 
-                <p class="section-subtitle">
+                <p class="section-subtitle" data-i18n="exp.subtitle">
                     EXPERIENCE THE ISLAND
                 </p>
 
-                <h2>Explore Our Experiences</h2>
+                <h2 data-i18n="exp.title">Explore Our Experiences</h2>
 
-                <p class="section-description">
+                <p class="section-description" data-i18n="exp.description">
                     From peaceful village life to golden beaches,
                     discover the authentic beauty of Sri Lanka.
                 </p>
 
             </div>
-
 
             <div class="experience-container">
 
@@ -109,12 +118,12 @@
                     <img src="images/village.jpg" alt="Sri Lankan village garden">
 
                     <div class="card-content">
-                        <h3>Village Life</h3>
-                        <p>
+                        <h3 data-i18n="exp.village.title">Village Life</h3>
+                        <p data-i18n="exp.village.description">
                             Experience authentic village traditions,
                             local food and warm hospitality.
                         </p>
-                        <a href="#contact">Discover More →</a>
+                        <a href="#contact" data-i18n="exp.discover">Discover More →</a>
                     </div>
                 </div>
 
@@ -123,12 +132,12 @@
                     <img src="images/nature.jpg" alt="Sri Lankan waterfall and forest">
 
                     <div class="card-content">
-                        <h3>Nature & Wildlife</h3>
-                        <p>
+                        <h3 data-i18n="exp.nature.title">Nature & Wildlife</h3>
+                        <p data-i18n="exp.nature.description">
                             Explore tropical forests, beautiful
                             waterfalls and amazing wildlife.
                         </p>
-                        <a href="#contact">Discover More →</a>
+                        <a href="#contact" data-i18n="exp.discover">Discover More →</a>
                     </div>
                 </div>
 
@@ -137,25 +146,26 @@
                     <img src="images/beach.jpg" alt="Sri Lankan sandy beach">
 
                     <div class="card-content">
-                        <h3>Beaches & Coastal Life</h3>
-                        <p>
+                        <h3 data-i18n="exp.beach.title">Beaches & Coastal Life</h3>
+                        <p data-i18n="exp.beach.description">
                             Discover golden sandy beaches, turquoise
                             waters and relaxing coastal villages.
                         </p>
-                        <a href="#contact">Discover More →</a>
+                        <a href="#contact" data-i18n="exp.discover">Discover More →</a>
                     </div>
                 </div>
+
                 <!-- Card 4 -->
                 <div class="experience-card">
                     <img src="images/tea.jpg" alt="Sri Lankan tea plantation">
 
                     <div class="card-content">
-                        <h3>Tea Country</h3>
-                        <p>
+                        <h3 data-i18n="exp.tea.title">Tea Country</h3>
+                        <p data-i18n="exp.tea.description">
                             Discover green tea plantations,
                             mountain views and local tea culture.
                         </p>
-                        <a href="#contact">Discover More →</a>
+                        <a href="#contact" data-i18n="exp.discover">Discover More →</a>
                     </div>
                 </div>
 
@@ -164,12 +174,12 @@
                     <img src="images/adventure.jpg" alt="Sri Lankan mountain scenery">
 
                     <div class="card-content">
-                        <h3>Adventure</h3>
-                        <p>
+                        <h3 data-i18n="exp.adventure.title">Adventure</h3>
+                        <p data-i18n="exp.adventure.description">
                             Enjoy hiking, scenic journeys and
                             exciting outdoor experiences.
                         </p>
-                        <a href="#contact">Discover More →</a>
+                        <a href="#contact" data-i18n="exp.discover">Discover More →</a>
                     </div>
                 </div>
 
@@ -177,22 +187,20 @@
 
         </section>
 
-
         <!-- TRALORA 3 O PHILOSOPHY -->
         <section class="three-o-section" id="philosophy">
 
             <div class="section-heading">
-                <h2>The TRALORA Difference</h2>
-                <p>A more personal way to discover Sri Lanka.</p>
+                <h2 data-i18n="philosophy.title">The TRALORA Difference</h2>
+                <p data-i18n="philosophy.subtitle">A more personal way to discover Sri Lanka.</p>
             </div>
 
             <div class="three-o-container">
 
                 <div class="three-o-card">
-
                     <i class="fa-solid fa-user-tie"></i>
-                    <h3>01. One Host</h3>
-                    <p>
+                    <h3 data-i18n="philosophy.host.title">01. One Host</h3>
+                    <p data-i18n="philosophy.host.description">
                         Personal attention from your first enquiry
                         until the end of your journey.
                     </p>
@@ -200,19 +208,17 @@
 
                 <div class="three-o-card">
                     <i class="fa-solid fa-people-group"></i>
-                    <h3>02. One Private Group</h3>
-
-                    <p>
+                    <h3 data-i18n="philosophy.group.title">02. One Private Group</h3>
+                    <p data-i18n="philosophy.group.description">
                         One private group at a time.
                         No strangers, no crowded group tours.
                     </p>
                 </div>
 
                 <div class="three-o-card">
-
                     <i class="fa-solid fa-route"></i>
-                    <h3>03. One Personalised Journey</h3>
-                    <p>
+                    <h3 data-i18n="philosophy.journey.title">03. One Personalised Journey</h3>
+                    <p data-i18n="philosophy.journey.description">
                         Every journey is thoughtfully planned
                         around your interests and preferences.
                     </p>
@@ -223,25 +229,26 @@
         </section>
 
 
+
         <!-- PERSONAL TRAVEL EXPERIENCE -->
         <section class="personal-section" id="personal">
 
             <div class="personal-content">
 
-                <h2>Your Journey, Personally Taken Care Of</h2>
+                <h2 data-i18n="personal.title">Your Journey, Personally Taken Care Of</h2>
 
-                <p class="personal-intro">
+                <p class="personal-intro" data-i18n="personal.intro">
                     At TRALORA, you're not just another booking.
                     You're our guest.
                 </p>
 
-                <p>
+                <p data-i18n="personal.description1">
                     From your first enquiry to the end of your
                     Sri Lankan journey, you communicate directly
                     with your personal host.
                 </p>
 
-                <p>
+                <p data-i18n="personal.description2">
                     Every journey is thoughtfully planned around
                     your interests, preferences and travel style.
                     We welcome one private group at a time,
@@ -249,7 +256,7 @@
                     meaningful way to discover Sri Lanka.
                 </p>
 
-                <p class="personal-highlight">
+                <p class="personal-highlight" data-i18n="personal.highlight">
                     No crowded tours. No standardised experiences.
                     Just genuine hospitality and a journey designed
                     around you.
@@ -264,39 +271,39 @@
         <section class="booking-section" id="booking">
 
             <div class="section-heading">
-                <h2>How to Plan Your TRALORA Journey</h2>
-                <p>Four simple steps to your personalised Sri Lankan experience.</p>
+                <h2 data-i18n="booking.title">How to Plan Your TRALORA Journey</h2>
+                <p data-i18n="booking.subtitle">Four simple steps to your personalised Sri Lankan experience.</p>
             </div>
 
             <div class="booking-container">
 
                 <div class="booking-card">
-                    <h3>01. Send an Enquiry</h3>
-                    <p>
+                    <h3 data-i18n="booking.step1.title">01. Send an Enquiry</h3>
+                    <p data-i18n="booking.step1.description">
                         Tell us your travel dates, group size
                         and the experiences you are interested in.
                     </p>
                 </div>
 
                 <div class="booking-card">
-                    <h3>02. Personal Discussion</h3>
-                    <p>
+                    <h3 data-i18n="booking.step2.title">02. Personal Discussion</h3>
+                    <p data-i18n="booking.step2.description">
                         We communicate directly to understand
                         your interests and travel preferences.
                     </p>
                 </div>
 
                 <div class="booking-card">
-                    <h3>03. Plan Your Journey</h3>
-                    <p>
+                    <h3 data-i18n="booking.step3.title">03. Plan Your Journey</h3>
+                    <p data-i18n="booking.step3.description">
                         We prepare a personalised travel plan
                         based on your interests and budget.
                     </p>
                 </div>
 
                 <div class="booking-card">
-                    <h3>04. Confirm Your Booking</h3>
-                    <p>
+                    <h3 data-i18n="booking.step4.title">04. Confirm Your Booking</h3>
+                    <p data-i18n="booking.step4.description">
                         Review the arrangements, agree on
                         the details and confirm your journey.
                     </p>
@@ -306,15 +313,16 @@
 
         </section>
 
+
         <!-- AVAILABILITY CALENDAR -->
 
         <section class="availability-section" id="availability">
 
             <div class="availability-container">
 
-                <h2>Check Our Availability</h2>
+                <h2 data-i18n="calendar.title">Check Our Availability</h2>
 
-                <p>
+                <p data-i18n="calendar.description">
                     Choose your preferred travel dates.
                     Let's plan your personalised Sri Lankan journey.
                 </p>
@@ -332,136 +340,128 @@
                     </div>
 
                     <div class="calendar-weekdays">
-                        <div>Sun</div>
-                        <div>Mon</div>
-                        <div>Tue</div>
-                        <div>Wed</div>
-                        <div>Thu</div>
-                        <div>Fri</div>
-                        <div>Sat</div>
+                        <div data-i18n="calendar.sun">Sun</div>
+                        <div data-i18n="calendar.mon">Mon</div>
+                        <div data-i18n="calendar.tue">Tue</div>
+                        <div data-i18n="calendar.wed">Wed</div>
+                        <div data-i18n="calendar.thu">Thu</div>
+                        <div data-i18n="calendar.fri">Fri</div>
+                        <div data-i18n="calendar.sat">Sat</div>
                     </div>
 
                     <div class="calendar-days" id="calendarDays"></div>
+
                     <p id="calendarMessage" class="calendar-message"></p>
+
                 </div>
 
                 <div class="calendar-legend">
 
-                    <span>🟢 Available</span>
-                    <span>🔵 Enquiry Received</span>
-                    <span>🟡 Reserved</span>
-                    <span>⚪ Unavailable</span>
+                    <span data-i18n="calendar.available">🟢 Available</span>
+                    <span data-i18n="calendar.enquiry">🔵 Enquiry Received</span>
+                    <span data-i18n="calendar.reserved">🟡 Reserved</span>
+                    <span data-i18n="calendar.unavailable">⚪ Unavailable</span>
 
                 </div>
 
             </div>
 
         </section>
+
+
 
         <!-- FREQUENTLY ASKED QUESTIONS -->
         <section class="faq-section" id="faq">
 
             <div class="section-heading">
-                <h2>Frequently Asked Questions</h2>
-                <p>Everything you need to know before your Sri Lankan journey.</p>
+                <h2 data-i18n="faq.title">Frequently Asked Questions</h2>
+                <p data-i18n="faq.subtitle">Everything you need to know before your Sri Lankan journey.</p>
             </div>
 
             <div class="faq-container">
 
                 <div class="faq-item">
-
                     <button type="button" class="faq-question">
-                        Is TRALORA a private travel service?
+                        <span data-i18n="faq.q1">Is TRALORA a private travel service?</span>
                         <span>+</span>
                     </button>
-
-                    <p class="faq-answer">
+                    <p class="faq-answer" data-i18n="faq.a1">
                         Yes. TRALORA welcomes one private group at a time,
                         offering a more personal travel experience.
                     </p>
-
                 </div>
 
                 <div class="faq-item">
-
                     <button type="button" class="faq-question">
-                        How many people can join a journey?
+                        <span data-i18n="faq.q2">How many people can join a journey?</span>
                         <span>+</span>
                     </button>
-
-                    <p class="faq-answer">
+                    <p class="faq-answer" data-i18n="faq.a2">
                         We initially focus on small private groups.
                         Please contact us to discuss your group size.
                     </p>
-
                 </div>
-                <div class="faq-item">
 
+                <div class="faq-item">
                     <button type="button" class="faq-question">
-                        Can I customise my travel itinerary?
+                        <span data-i18n="faq.q3">Can I customise my travel itinerary?</span>
                         <span>+</span>
                     </button>
-
-                    <p class="faq-answer">
+                    <p class="faq-answer" data-i18n="faq.a3">
                         Yes. We plan journeys around your interests,
                         travel style and preferences.
                     </p>
-
                 </div>
-                <div class="faq-item">
 
+                <div class="faq-item">
                     <button type="button" class="faq-question">
-                        Do you provide airport pickup?
+                        <span data-i18n="faq.q4">Do you provide airport pickup?</span>
                         <span>+</span>
                     </button>
-
-                    <p class="faq-answer">
+                    <p class="faq-answer" data-i18n="faq.a4">
                         Airport pickup and transportation arrangements
                         can be discussed when planning your journey.
                     </p>
-
                 </div>
-                <div class="faq-item">
 
+                <div class="faq-item">
                     <button type="button" class="faq-question">
-                        Which languages can you communicate in?
+                        <span data-i18n="faq.q5">Which languages can you communicate in?</span>
                         <span>+</span>
                     </button>
-
-                    <p class="faq-answer">
+                    <p class="faq-answer" data-i18n="faq.a5">
                         We can communicate in English and Korean
                         to help make your journey easier.
                     </p>
-
                 </div>
-                <div class="faq-item">
 
+                <div class="faq-item">
                     <button type="button" class="faq-question">
-                        How do I confirm my booking?
+                        <span data-i18n="faq.q6">How do I confirm my booking?</span>
                         <span>+</span>
                     </button>
-
-                    <p class="faq-answer">
+                    <p class="faq-answer" data-i18n="faq.a6">
                         Send us an enquiry first. We will discuss
                         your plans, arrangements and availability
-                        before confirming your booking..
+                        before confirming your booking.
                     </p>
-
                 </div>
 
             </div>
-
         </section>
+
 
         <section class="destinations" id="destinations">
 
             <div class="section-heading">
 
-                <p class="section-subtitle">BEAUTIFUL PLACES</p>
+                <p class="section-subtitle" data-i18n="dest.subtitle">
+                    BEAUTIFUL PLACES
+                </p>
 
-                <h2>Discover Sri Lanka</h2>
+                <h2 data-i18n="dest.title">Discover Sri Lanka</h2>
 
-                <p class="section-description">
+                <p class="section-description" data-i18n="dest.description">
                     Explore the island's remarkable destinations,
                     from ancient kingdoms to misty mountains
                     and beautiful tropical beaches.
@@ -477,8 +477,10 @@
 
                     <div class="destination-content">
                         <h3>Sigiriya</h3>
-                        <p>Discover ancient history and the famous Lion Rock.</p>
-                        <a href="#contact">Explore Destination →</a>
+                        <p data-i18n="dest.sigiriya.description">
+                            Discover ancient history and the famous Lion Rock.
+                        </p>
+                        <a href="#contact" data-i18n="dest.explore">Explore Destination →</a>
                     </div>
                 </div>
 
@@ -488,8 +490,10 @@
 
                     <div class="destination-content">
                         <h3>Ella</h3>
-                        <p>Enjoy green mountains, tea plantations and scenic views.</p>
-                        <a href="#contact">Explore Destination →</a>
+                        <p data-i18n="dest.ella.description">
+                            Enjoy green mountains, tea plantations and scenic views.
+                        </p>
+                        <a href="#contact" data-i18n="dest.explore">Explore Destination →</a>
                     </div>
                 </div>
 
@@ -499,8 +503,10 @@
 
                     <div class="destination-content">
                         <h3>Galle</h3>
-                        <p>Experience colonial heritage and charming coastal streets.</p>
-                        <a href="#contact">Explore Destination →</a>
+                        <p data-i18n="dest.galle.description">
+                            Experience colonial heritage and charming coastal streets.
+                        </p>
+                        <a href="#contact" data-i18n="dest.explore">Explore Destination →</a>
                     </div>
                 </div>
 
@@ -510,8 +516,10 @@
 
                     <div class="destination-content">
                         <h3>Mirissa</h3>
-                        <p>Relax on golden beaches and enjoy the beautiful ocean.</p>
-                        <a href="#contact">Explore Destination →</a>
+                        <p data-i18n="dest.mirissa.description">
+                            Relax on golden beaches and enjoy the beautiful ocean.
+                        </p>
+                        <a href="#contact" data-i18n="dest.explore">Explore Destination →</a>
                     </div>
                 </div>
 
@@ -529,25 +537,29 @@
 
                 <div class="about-content">
 
-                    <p class="section-subtitle">OUR STORY</p>
+                    <p class="section-subtitle" data-i18n="about.subtitle">
+                        OUR STORY
+                    </p>
 
-                    <h2>Discover Sri Lanka Beyond the Ordinary</h2>
+                    <h2 data-i18n="about.title">
+                        Discover Sri Lanka Beyond the Ordinary
+                    </h2>
 
-                    <p>
+                    <p data-i18n="about.description1">
                         At TRALORA, we believe the beauty of Sri Lanka
                         is found not only in famous destinations, but
                         also in its peaceful villages, welcoming people,
                         rich traditions and untouched natural places.
                     </p>
 
-                    <p>
+                    <p data-i18n="about.description2">
                         Our goal is to help travellers experience the
                         authentic side of Sri Lanka through personalised
                         journeys, local connections and unforgettable
                         adventures.
                     </p>
 
-                    <a href="#contact" class="about-button">
+                    <a href="#contact" class="about-button" data-i18n="about.button">
                         Discover Our Story
                     </a>
 
@@ -556,15 +568,17 @@
             </div>
 
         </section>
+
+
         <section class="contact" id="contact">
 
             <div class="section-heading">
 
-                <p class="section-subtitle">LET'S PLAN YOUR JOURNEY</p>
+                <p class="section-subtitle" data-i18n="contact.subtitle">LET'S PLAN YOUR JOURNEY</p>
 
-                <h2>Start Your Sri Lankan Adventure</h2>
+                <h2 data-i18n="contact.title">Start Your Sri Lankan Adventure</h2>
 
-                <p class="section-description">
+                <p class="section-description" data-i18n="contact.description">
                     Have a question or planning a visit to Sri Lanka?
                     Get in touch with us. We'd love to hear from you.
                 </p>
@@ -573,19 +587,18 @@
 
             <div class="contact-container">
 
-
                 <div class="contact-info">
 
-                    <h3>Contact TRALORA</h3>
+                    <h3 data-i18n="contact.heading">Contact TRALORA</h3>
 
-                    <p>
+                    <p data-i18n="contact.intro">
                         Your journey to discover the unseen Sri Lanka
                         starts here. We are happy to help you plan
                         an unforgettable experience.
                     </p>
 
                     <div class="contact-detail">
-                        <strong>Email</strong>
+                        <strong data-i18n="contact.email">Email</strong>
                         <p>
                             <a href="mailto:hello@tralora.lk">
                                 hello@tralora.lk
@@ -593,123 +606,133 @@
                         </p>
                     </div>
 
-
                     <div class="contact-detail">
 
-                        <strong>WhatsApp</strong>
+                        <strong data-i18n="contact.whatsapp">WhatsApp</strong>
 
                         <a href="https://wa.me/94762848313" target="_blank" class="contact-whatsapp">
-
                             <i class="fa-brands fa-whatsapp"></i>
-                            Chat with us on WhatsApp
-
+                            <span data-i18n="contact.whatsappButton">Chat with us on WhatsApp</span>
                         </a>
 
                         <p class="phone-number">
-                            Phone:
+                            <span data-i18n="contact.phone">Phone:</span>
                             <a href="tel:+94762848313">
                                 +94 76 284 8313
                             </a>
                         </p>
 
-                        <p class="contact-note">
+                        <p class="contact-note" data-i18n="contact.phoneNote">
                             You can also call or send us a regular SMS.
                         </p>
 
                     </div>
 
-
                     <div class="contact-detail">
-                        <strong>Our Location</strong>
+                        <strong data-i18n="contact.location">Our Location</strong>
                         <p>Sri Lanka</p>
-                        <p>Discover authentic local experiences with us.</p>
+                        <p data-i18n="contact.locationDescription">
+                            Discover authentic local experiences with us.
+                        </p>
                     </div>
 
                     <div class="contact-detail">
-                        <strong>Our Speciality</strong>
-                        <p>Private tours, village experiences, nature,
-                            wildlife and beautiful beaches.</p>
+                        <strong data-i18n="contact.speciality">Our Speciality</strong>
+                        <p data-i18n="contact.specialityDescription">
+                            Private tours, village experiences, nature,
+                            wildlife and beautiful beaches.
+                        </p>
                     </div>
 
                 </div>
-
 
                 <div class="contact-form">
 
                     <form id="contactForm">
 
-                        <label for="name">Your Name</label>
-                        <input type="text" id="name" placeholder="Enter your name" required>
+                        <label for="name" data-i18n="form.name">Your Name</label>
+                        <input type="text" id="name" placeholder="Enter your name"
+                            data-i18n-placeholder="form.namePlaceholder" required>
 
-                        <label for="email">Email Address</label>
-                        <input type="email" id="email" placeholder="Enter your email" required>
-                        <label for="country">Your Country</label>
+                        <label for="email" data-i18n="form.email">Email Address</label>
+                        <input type="email" id="email" placeholder="Enter your email"
+                            data-i18n-placeholder="form.emailPlaceholder" required>
+
+                        <label for="country" data-i18n="form.country">Your Country</label>
 
                         <select id="country" name="country" required>
-                            <option value="">Select your country</option>
-                            <option value="South Korea">South Korea</option>
-                            <option value="United Kingdom">United Kingdom</option>
-                            <option value="United States">United States</option>
-                            <option value="Australia">Australia</option>
-                            <option value="Germany">Germany</option>
-                            <option value="France">France</option>
-                            <option value="Canada">Canada</option>
-                            <option value="Netherlands">Netherlands</option>
-                            <option value="Denmark">Denmark</option>
-                            <option value="Switzerland">Switzerland</option>
-                            <option value="Japan">Japan</option>
-                            <option value="China">China</option>
-                            <option value="New Zealand">New Zealand</option>
-                            <option value="Spain">Spain</option>
-                            <option value="Russia">Russia</option>
-                            <option value="India">India</option>
-                            <option value="Other">Other</option>
+                            <option value="" data-i18n="form.countryPlaceholder">Select your country</option>
+                            <option value="South Korea" data-i18n="country.southKorea">South Korea</option>
+                            <option value="United Kingdom" data-i18n="country.uk">United Kingdom</option>
+                            <option value="United States" data-i18n="country.us">United States</option>
+                            <option value="Australia" data-i18n="country.australia">Australia</option>
+                            <option value="Germany" data-i18n="country.germany">Germany</option>
+                            <option value="France" data-i18n="country.france">France</option>
+                            <option value="Canada" data-i18n="country.canada">Canada</option>
+                            <option value="Netherlands" data-i18n="country.netherlands">Netherlands</option>
+                            <option value="Denmark" data-i18n="country.denmark">Denmark</option>
+                            <option value="Switzerland" data-i18n="country.switzerland">Switzerland</option>
+                            <option value="Japan" data-i18n="country.japan">Japan</option>
+                            <option value="China" data-i18n="country.china">China</option>
+                            <option value="New Zealand" data-i18n="country.newZealand">New Zealand</option>
+                            <option value="Spain" data-i18n="country.spain">Spain</option>
+                            <option value="Russia" data-i18n="country.russia">Russia</option>
+                            <option value="India" data-i18n="country.india">India</option>
+                            <option value="Other" data-i18n="country.other">Other</option>
                         </select>
-                        <label for="phone">Phone / WhatsApp Number</label>
 
-                        <input type="tel" id="phone" name="phone" placeholder="Include your country code (e.g. +82)">
-                        <label for="travelDate">Expected Arrival Date</label>
+                        <label for="phone" data-i18n="form.phone">Phone / WhatsApp Number</label>
+                        <input type="tel" id="phone" name="phone" placeholder="Include your country code (e.g. +82)"
+                            data-i18n-placeholder="form.phonePlaceholder">
 
+                        <label for="travelDate" data-i18n="form.travelDate">Expected Arrival Date</label>
                         <input type="date" id="travelDate" name="travelDate">
-                        <label for="travellers">Number of Travellers</label>
+
+                        <label for="travellers" data-i18n="form.travellers">Number of Travellers</label>
 
                         <select id="travellers" name="travellers">
-                            <option value="">Select number of travellers</option>
-                            <option value="1">1 Person</option>
-                            <option value="2">2 People</option>
-                            <option value="3">3 People</option>
-                            <option value="4">4 People</option>
-                            <option value="5">5 People</option>
-                            <option value="6">6 People</option>
-                            <option value="7+">7 or More People</option>
+                            <option value="" data-i18n="form.travellersPlaceholder">Select number of travellers</option>
+                            <option value="1" data-i18n="travellers.one">1 Person</option>
+                            <option value="2" data-i18n="travellers.two">2 People</option>
+                            <option value="3" data-i18n="travellers.three">3 People</option>
+                            <option value="4" data-i18n="travellers.four">4 People</option>
+                            <option value="5" data-i18n="travellers.five">5 People</option>
+                            <option value="6" data-i18n="travellers.six">6 People</option>
+                            <option value="7+" data-i18n="travellers.sevenPlus">7 or More People</option>
                         </select>
 
-                        <label for="experience">Preferred Experience</label>
+                        <label for="experience" data-i18n="form.experience">Preferred Experience</label>
 
                         <select id="experience" name="experience">
-                            <option value="">Choose an experience</option>
-                            <option value="Village Life">Village Life</option>
-                            <option value="Nature and Wildlife">Nature and Wildlife</option>
-                            <option value="Beaches">Beaches and Coastal Life</option>
-                            <option value="Tea Country">Tea Country</option>
-                            <option value="Adventure">Adventure</option>
-                            <option value="Cultural Tours">Cultural Tours</option>
-                            <option value="Private Tour">Custom Private Tour</option>
+                            <option value="" data-i18n="form.experiencePlaceholder">Choose an experience</option>
+                            <option value="Village Life" data-i18n="experience.village">Village Life</option>
+                            <option value="Nature and Wildlife" data-i18n="experience.nature">Nature and Wildlife
+                            </option>
+                            <option value="Beaches" data-i18n="experience.beaches">Beaches and Coastal Life</option>
+                            <option value="Tea Country" data-i18n="experience.tea">Tea Country</option>
+                            <option value="Adventure" data-i18n="experience.adventure">Adventure</option>
+                            <option value="Cultural Tours" data-i18n="experience.cultural">Cultural Tours</option>
+                            <option value="Private Tour" data-i18n="experience.private">Custom Private Tour</option>
                         </select>
-                        <label for="message">Your Message</label>
-                        <textarea id="message" rows="5" placeholder="Tell us about your travel plans"
-                            required></textarea>
 
-                        <button type="submit">Send Enquiry</button>
+                        <label for="message" data-i18n="form.message">Your Message</label>
+                        <textarea id="message" rows="5" placeholder="Tell us about your travel plans"
+                            data-i18n-placeholder="form.messagePlaceholder" required></textarea>
+
+                        <button type="submit" data-i18n="form.submit">Send Enquiry</button>
 
                     </form>
+
                     <div id="formStatus" class="form-status" aria-live="polite"></div>
+
                 </div>
 
             </div>
 
         </section>
+
     </main>
+
 
 
     <footer class="footer">
@@ -720,7 +743,7 @@
                 <h2>TRALORA</h2>
                 <h4>Discover the Unseen Sri Lanka</h4>
 
-                <p>
+                <p data-i18n="footer.description">
                     Explore authentic experiences,
                     beautiful destinations and the
                     natural beauty of Sri Lanka.
@@ -728,16 +751,16 @@
             </div>
 
             <div class="footer-links">
-                <h3>Explore</h3>
-                <a href="#home">Home</a>
-                <a href="#experiences">Experiences</a>
-                <a href="#destinations">Destinations</a>
-                <a href="#about">Our Story</a>
-                <a href="#contact">Contact</a>
+                <h3 data-i18n="footer.explore">Explore</h3>
+                <a href="#home" data-i18n="nav.home">Home</a>
+                <a href="#experiences" data-i18n="nav.experiences">Experiences</a>
+                <a href="#destinations" data-i18n="nav.destinations">Destinations</a>
+                <a href="#about" data-i18n="nav.about">Our Story</a>
+                <a href="#contact" data-i18n="nav.contact">Contact</a>
             </div>
 
             <div class="footer-contact">
-                <h3>Contact Us</h3>
+                <h3 data-i18n="footer.contact">Contact Us</h3>
 
                 <p>Sri Lanka</p>
 
@@ -753,23 +776,24 @@
         </div>
 
         <div class="footer-whatsapp">
-            <p>Ready to discover Sri Lanka?</p>
+            <p data-i18n="footer.ready">Ready to discover Sri Lanka?</p>
 
             <a href="https://wa.me/94762848313?text=Hello%20TRALORA!%20I%20am%20interested%20in%20visiting%20Sri%20Lanka."
                 target="_blank" class="whatsapp-button">
 
                 <i class="fa-brands fa-whatsapp"></i>
-                Chat with us on WhatsApp
+                <span data-i18n="footer.whatsapp">Chat with us on WhatsApp</span>
 
             </a>
         </div>
 
         <div class="footer-bottom">
-            <p>© 2026 TRALORA. All rights reserved.</p>
+            <p data-i18n="footer.copyright">© 2026 TRALORA. All rights reserved.</p>
             <p>Discover the Unseen Sri Lanka.</p>
         </div>
 
     </footer>
+
     <!-- BACK TO TOP BUTTON -->
     <button id="backToTop" type="button" title="Back to top">
         ↑
