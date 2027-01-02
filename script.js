@@ -420,7 +420,12 @@ if (calendarDays && monthYear && prevMonth && nextMonth) {
 
     document.addEventListener(
         "traloraTranslationsReady",
-        loadBookings,
+        function () {
+            loadBookings();
+
+            // Refresh booking availability every 30 seconds
+            setInterval(loadBookings, 30000);
+        },
         { once: true }
     );
 
