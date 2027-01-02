@@ -8,23 +8,29 @@ body {
     font-family: Arial, sans-serif;
     background: #F5F7EF;
     color: #243329;
+    line-height: 1.6;
 }
+
+/* HEADER */
 
 .admin-header {
     background: #285B3B;
     color: white;
-    padding: 25px;
+    padding: 28px 20px;
     text-align: center;
 }
 
 .admin-header h1 {
-    font-size: 28px;
+    font-size: 30px;
     letter-spacing: 2px;
 }
 
 .admin-header p {
-    margin-top: 8px;
+    margin-top: 6px;
+    color: #E2EBDD;
 }
+
+/* MAIN CONTAINER */
 
 .admin-container {
     max-width: 1000px;
@@ -34,31 +40,38 @@ body {
 
 .admin-container h2 {
     margin-bottom: 25px;
+    font-size: 26px;
 }
+
+/* SECTIONS */
 
 .booking-form,
 .booking-list {
     background: white;
-    padding: 25px;
+    padding: 28px;
     margin-bottom: 25px;
-    border-radius: 10px;
-    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+    border-radius: 12px;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.06);
 }
 
 .booking-form h3,
 .booking-list h3 {
     color: #285B3B;
-    margin-bottom: 20px;
+    margin-bottom: 22px;
+    font-size: 20px;
 }
 
 /* BOOKING ITEMS */
 
 .booking-item {
-    background: #F5F7EF;
-    padding: 18px;
-    margin-bottom: 15px;
-    border-left: 4px solid #285B3B;
-    border-radius: 6px;
+    background: #F8FAF5;
+    padding: 20px;
+    margin-bottom: 18px;
+    border-left: 5px solid #285B3B;
+    border-radius: 8px;
+    border-top: 1px solid #E5EADF;
+    border-right: 1px solid #E5EADF;
+    border-bottom: 1px solid #E5EADF;
 }
 
 .booking-item p {
@@ -72,42 +85,130 @@ body {
 
 .booking-item hr {
     border: none;
-    border-top: 1px solid #ddd;
-    margin-top: 15px;
+    border-top: 1px solid #E0E6DA;
+    margin: 15px 0;
 }
 
-/* ADD BOOKING FORM */
+/* ALL FORMS */
 
-#bookingForm {
+#bookingForm,
+#editBookingForm {
     display: flex;
     flex-direction: column;
     gap: 12px;
 }
 
-#bookingForm label {
+#bookingForm label,
+#editBookingForm label {
     font-weight: bold;
     color: #285B3B;
 }
 
 #bookingForm input,
-#bookingForm select {
-    padding: 12px;
-    border: 1px solid #ccc;
-    border-radius: 6px;
+#bookingForm select,
+#editBookingForm input,
+#editBookingForm select {
+    padding: 13px;
+    border: 1px solid #D4DCCF;
+    border-radius: 7px;
     font-size: 15px;
     width: 100%;
+    background: white;
+    color: #243329;
 }
 
-#bookingForm button {
+#bookingForm input:focus,
+#bookingForm select:focus,
+#editBookingForm input:focus,
+#editBookingForm select:focus {
+    outline: none;
+    border-color: #39784B;
+    box-shadow: 0 0 0 3px rgba(57, 120, 75, 0.12);
+}
+
+/* BUTTONS */
+
+#bookingForm button,
+#editBookingForm button {
     background: #285B3B;
     color: white;
     padding: 13px;
     border: none;
+    border-radius: 7px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+#bookingForm button:hover,
+#editBookingForm button:hover {
+    background: #39784B;
+}
+
+/* EDIT AND DELETE BUTTONS */
+
+.booking-item button {
+    padding: 9px 18px;
+    border: none;
     border-radius: 6px;
-    font-size: 16px;
+    margin-right: 10px;
+    margin-top: 5px;
+    font-size: 14px;
+    font-weight: bold;
     cursor: pointer;
 }
 
-#bookingForm button:hover {
+.booking-item button:first-of-type {
     background: #39784B;
+    color: white;
+}
+
+.booking-item button:first-of-type:hover {
+    background: #285B3B;
+}
+
+.booking-item button:last-of-type {
+    background: #F3E5E1;
+    color: #9B3D30;
+}
+
+.booking-item button:last-of-type:hover {
+    background: #E8CEC7;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .admin-header {
+        padding: 22px 15px;
+    }
+
+    .admin-header h1 {
+        font-size: 25px;
+    }
+
+    .admin-container {
+        margin: 20px auto;
+        padding: 12px;
+    }
+
+    .admin-container h2 {
+        font-size: 22px;
+    }
+
+    .booking-form,
+    .booking-list {
+        padding: 18px;
+    }
+
+    .booking-item {
+        padding: 15px;
+    }
+
+    .booking-item button {
+        padding: 10px 15px;
+    }
+
 }
