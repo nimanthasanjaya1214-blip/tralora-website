@@ -51,6 +51,33 @@
 
             <div id="bookingContainer"></div>
 
+            <div id="editBookingSection" class="booking-form" style="display: none;">
+
+                <h3>Edit Booking</h3>
+
+                <form id="editBookingForm">
+
+                    <input type="hidden" id="editBookingId">
+
+                    <label for="editStartDate">Start Date</label>
+                    <input type="date" id="editStartDate" required>
+
+                    <label for="editEndDate">End Date</label>
+                    <input type="date" id="editEndDate" required>
+
+                    <label for="editBookingStatus">Booking Status</label>
+                    <select id="editBookingStatus" required>
+                        <option value="reserved">Reserved</option>
+                        <option value="enquiry">Enquiry</option>
+                        <option value="unavailable">Unavailable</option>
+                    </select>
+
+                    <button type="submit">Save Changes</button>
+                    <button type="button" id="cancelEdit">Cancel</button>
+
+                </form>
+
+            </div>
         </section>
 
     </main>
